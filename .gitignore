@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+data/
+runs/
+.env.*
+docs/*.aux
+docs/*.log
